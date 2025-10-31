@@ -15,7 +15,6 @@ Primary source: `https://www.kaggle.com/datasets/muhammedderric/fitness-classifi
 ### Repo Structure
 
 - `fitness.ipynb`: Main analysis and modeling notebook
-- `fitness_dataset.csv`: Synthetic dataset used by the notebook
 - `archive/`: Supporting metadata and assets
 - `requirements.txt`: Python dependencies
 - `.gitignore`: Excludes checkpoints and local artifacts
