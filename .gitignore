@@ -1,0 +1,38 @@
+# OS / Editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Environments / deps
+.env
+.venv/
+venv/
+ENV/
+
+# Data / artifacts 
+*.log
+*.tmp
+*.cache/
+outputs/
+artifacts/
+
+# Jupyter
+.jupyter/
+
+# Project datasets
+fitness_dataset.csv
+fitness_dataset-checkpoint.csv
