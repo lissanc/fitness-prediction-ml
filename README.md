@@ -10,7 +10,6 @@
 Primary source: `https://www.kaggle.com/datasets/muhammedderric/fitness-classification-dataset-synthetic/data` (Kaggle).
 
 - Please refer to the Kaggle page for the dataset’s license and usage terms.
-- If you redistribute or publish results, credit the author and link to the Kaggle source above.
 
 ### Repo Structure
 
